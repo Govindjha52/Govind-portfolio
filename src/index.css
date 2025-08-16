@@ -1,0 +1,68 @@
+/* Tailwind base */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* App styles */
+html,
+body,
+#root {
+  height: 100%;
+}
+a{
+  padding: 5px 10px;
+  border-radius: 15px !important;
+}
+section{
+  padding: 12px !important;
+}
+.body-gradient {
+  background-image: theme("backgroundImage.aurora");
+  background-color: #0a0a0a;
+  background-attachment: fixed;
+}
+
+.noise-overlay::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url("/noise.png");
+  opacity: 0.05;
+  pointer-events: none;
+}
+
+.container-max {
+  @apply max-w-6xl mx-auto px-4;
+}
+
+.section {
+  @apply py-16 sm:py-20;
+}
+
+.section-title {
+  @apply text-2xl sm:text-3xl font-semibold tracking-tight mb-6;
+}
+
+.card {
+  @apply rounded-xl border border-white/10 bg-white/5 backdrop-blur-sm shadow-lg;
+}
+
+.card-hover {
+  @apply transition hover:shadow-xl hover:bg-white/10;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500 focus:ring-offset-neutral-900;
+}
+
+.btn-primary {
+  @apply bg-primary-500 text-white hover:bg-primary-600;
+}
+
+.input {
+  @apply w-full rounded-lg border border-white/10 bg-white/5 px-3 py-2 outline-none placeholder:text-neutral-400 focus:ring-2 focus:ring-primary-500;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full bg-white/10 px-2.5 py-1 text-xs text-neutral-200;
+}
